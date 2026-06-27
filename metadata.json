@@ -1,0 +1,6 @@
+{
+  "name": "Keamanan Perempuan",
+  "description": "Aplikasi keselamatan perempuan berbasis web mobile-first dengan pelacakan lokasi real-time, tombol SOS, kontak tepercaya, dan rute aman.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
